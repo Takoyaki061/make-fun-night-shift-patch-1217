@@ -133,7 +133,7 @@ def draw():
     for x, y, r in ((250, 300, 16), (790, 270, 13), (720, 690, 15),
                     (270, 700, 12), (640, 210, 10), (350, 190, 10)):
         star(x, y, r, CREAM)
-    for x, y in ((300, 430), (760, 470), (680, 790), (330, 800), (820, 590)):
+    for x, y in ((300, 430), (760, 470), (700, 760), (330, 800), (820, 590)):
         disc(x, y, 6, TEAL)
     # Crescent moon behind the operator, upper left.
     disc(392, 430, 215, CREAM)
@@ -167,7 +167,7 @@ def draw():
     rrect(420, 676, 604, 724, 22, ORANGE)
     disc(512, 700, 15, CREAM)
     # Lettering: huge, crisp, correctly spelled.
-    text("NIGHT SHIFT", 512, 142, 9, CREAM, tracking=2)
+    text("NIGHT SHIFT", 512, 168, 7, CREAM, tracking=2)
     text("OPERATOR", 512, 786, 10, ORANGE, tracking=2)
     text("AI-03:00", 512, 884, 5, TEAL, tracking=2)
 
